@@ -23,3 +23,4 @@ async function fetchData() {
 }
 
 getData()
+// trigger coderabbit
